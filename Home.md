@@ -15,7 +15,7 @@ When Raspberry pi keeps the IP and stops network communication:
 You can clear that buffer by reading from it (cat /dev/xconsole), but then it'll fill up again over time. You can also remove a bit of configuration to stop that buffer being used.
 
 As root edit the /etc/rsyslog.conf file and remove the following lines from the bottom of the file.
-`daemon.*;mail.*;\`
+    `daemon.*;mail.*;\`
         `news.err;\`
         `*.=debug;*.=info;\`
         `*.=notice;*.=warn       |/dev/xconsole`
