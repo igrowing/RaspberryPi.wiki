@@ -5,6 +5,7 @@ How to initialize Raspberry Pi with network on first boot without keyboard, scre
 Recommended software to install for Smart home use:
     sudo pip install paho-mqtt
     sudo pip install Adafruit_GPIO
+    sudo pip install redis
 
 
 ---
