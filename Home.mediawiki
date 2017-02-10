@@ -1,6 +1,6 @@
 Welcome to the RaspberryPi wiki!
 
-[[How to initialize Raspberry Pi with network on first boot without keyboard, screen and cable. Even with WiFi!]](https://medium.com/a-path-to-pi/adding-ssh-and-wifi-to-a-headless-raspberry-pi-3-fresh-install-54be6634716e#.abypglzhr)  Understand the principle, modify to your needs.
+[https://medium.com/a-path-to-pi/adding-ssh-and-wifi-to-a-headless-raspberry-pi-3-fresh-install-54be6634716e#.abypglzhr How to initialize Raspberry Pi with network on first boot without keyboard, screen and cable. Even with WiFi.]  Understand the principle, modify to your needs.
 
 Recommended software to install for Smart home use:
     sudo apt-get install -y python-dev
