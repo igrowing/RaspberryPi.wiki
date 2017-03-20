@@ -11,6 +11,7 @@ Recommended software to install for Smart home use:
     sudo pip install hiredis           # ?
     sudo apt-get install redis-server  # ?
     sudo apt-get install locate
+    sudo apt-get install restartd
 
 ---
 
