@@ -11,7 +11,6 @@ Recommended software to install for Smart home use:
     sudo pip install hiredis           # ?
     sudo apt-get install redis-server  # ?
     sudo apt-get install locate
-    sudo apt-get install restartd
 
 ---
 
@@ -31,3 +30,8 @@ As root edit the /etc/rsyslog.conf file and remove the following lines from the 
 
 You can then restart the rsyslog service with
     sudo systemctl restart rsyslog.service
+
+
+How to remove/uninstall restartd
+    sudo rm -f /etc/init.d/restartd /usr/sbin/restartd /etc/init.d/restartd
+Restartd is useful service for some cases. 
