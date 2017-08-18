@@ -1,6 +1,21 @@
-Welcome to the RaspberryPi wiki!
+# Welcome to the RaspberryPi wiki!
 
-[https://medium.com/a-path-to-pi/adding-ssh-and-wifi-to-a-headless-raspberry-pi-3-fresh-install-54be6634716e#.abypglzhr How to initialize Raspberry Pi with network on first boot without keyboard, screen and cable. Even with WiFi.]  Understand the principle, modify to your needs.
+[https://medium.com/a-path-to-pi/adding-ssh-and-wifi-to-a-headless-raspberry-pi-3-fresh-install-54be6634716e#.abypglzhr How to initialize Raspberry Pi with network on first boot without keyboard, screen and cable. Even with WiFi.] 
+3 Things to do:
+* Burn normal Jessie image on SD card.
+* Add empty `ssh` file in `boot` partition of the SD.
+* Add `wpa_supplicant.conf` file in boot partition of the SD with content.
+
+     network={
+        ssid="your_ssid"
+        # Add next line for hidden SSID only.
+        scan_ssid=1
+        psk="your_pass"
+        key_mgmt=WPA-PSK
+        priority=100
+     }
+
+
 
 Recommended software to install for Smart home use:
     sudo apt-get install -y python-dev
