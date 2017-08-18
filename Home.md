@@ -1,6 +1,6 @@
 # Welcome to the RaspberryPi wiki!
 
-[https://medium.com/a-path-to-pi/adding-ssh-and-wifi-to-a-headless-raspberry-pi-3-fresh-install-54be6634716e#.abypglzhr How to initialize Raspberry Pi with network on first boot without keyboard, screen and cable. Even with WiFi.] 
+[How to initialize Raspberry Pi with network on first boot without keyboard, screen and cable. Even with WiFi.](https://medium.com/a-path-to-pi/adding-ssh-and-wifi-to-a-headless-raspberry-pi-3-fresh-install-54be6634716e#.abypglzhr)
 3 Things to do:
 * Burn normal Jessie image on SD card.
 * Add empty `ssh` file in `boot` partition of the SD.
@@ -15,7 +15,10 @@
         priority=100
      }
 
+[Setting hostname to Raspberry Pi](https://www.howtogeek.com/167195/how-to-change-your-raspberry-pi-or-other-linux-devices-hostname/)
 
+Batch install of Python modules:
+`sudo pip install -r requirements.txt`
 
 Recommended software to install for Smart home use:
     sudo apt-get install -y python-dev
