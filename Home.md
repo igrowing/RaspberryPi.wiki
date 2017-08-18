@@ -20,6 +20,7 @@
 Batch install of Python modules:
 `sudo pip install -r requirements.txt`
 
+
 Get project from remote git repo:
 
 `git init`
@@ -30,13 +31,14 @@ Get project from remote git repo:
 
 Recommended software to install for Smart home use:
     sudo apt-get install -y python-dev
+    sudo apt-get install -y mosquitto
+    sudo apt-get install locate
+    sudo apt-get install chkconfig
     sudo pip install paho-mqtt
     sudo pip install Adafruit_GPIO
-    sudo apt-get install chkconfig
     sudo pip install redis             # ?
     sudo pip install hiredis           # ?
     sudo apt-get install redis-server  # ?
-    sudo apt-get install locate
 
 ---
 
