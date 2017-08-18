@@ -20,6 +20,14 @@
 Batch install of Python modules:
 `sudo pip install -r requirements.txt`
 
+Get project from remote git repo:
+
+`git init`
+
+`git remote add origin ssh://server/path/`
+
+`git clone ssh://server/path/`
+
 Recommended software to install for Smart home use:
     sudo apt-get install -y python-dev
     sudo pip install paho-mqtt
