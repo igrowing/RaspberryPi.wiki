@@ -18,20 +18,20 @@
 [Setting hostname to Raspberry Pi](https://www.howtogeek.com/167195/how-to-change-your-raspberry-pi-or-other-linux-devices-hostname/)
 
 Batch install of Python modules:
-`sudo pip install -r requirements.txt`
+
+    `sudo pip install -r requirements.txt`
 
 
 Get project from remote git repo:
 
-`git init`
-
-`git remote add origin ssh://server/path/`
-
-`git clone ssh://server/path/`
+    `git init`
+    `git remote add origin ssh://server/path/`
+    `git clone ssh://server/path/`
 
 Recommended software to install for Smart home use:
+
     sudo apt-get install -y python-dev
-    sudo apt-get install -y mosquitto
+    sudo apt-get install -y mosquitto mosquitto-clients python-mosquitto
     sudo apt-get install locate
     sudo apt-get install chkconfig
     sudo pip install paho-mqtt
